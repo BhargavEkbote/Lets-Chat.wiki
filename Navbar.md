@@ -1,0 +1,22 @@
+The navigation bar (navbar for short) is a menu in LetsChat that can be used to navigate through and between different pages, is very easy to customise and add extra sections to.
+
+#### This is where the buttons are located and can be customised/extended:
+
+```HTML
+<div class="collapse navbar-collapse" id="myNavbar">
+		<ul class=" nav navbar-nav">
+			<li><a href="extra.html">Experiments</a></li>
+			<li><a href="filter.html">Realtime Filters</a></li>
+			<li><a href="#whatsnew">  </a></li>
+			<li><a href="#contact"> </a></li>
+		</ul>
+	</div>
+```
+
+#### Over here you can customise the name:
+
+```HTML
+<a class="navbar-brand" href="LetsChat_room.html">
+			LetsChat
+		</a>
+```
