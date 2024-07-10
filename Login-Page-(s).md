@@ -18,9 +18,15 @@ The login page is usually located in the index.html file, the default one can be
 <script src="LetsChat.js"></script>
 ```
 
-3. In the <code>body</code> section, there needs to be a textbox to enter the username and that textbox must have the id <code>user_name</code>.
+3. In the <code>body</code> section, there needs to be a textbox to enter the username and that textbox must have the id <code>user_name</code>:
+```HTML
+<input type="text" id="user_name" placeholder="Enter your username">
+```
 
-4. Now, create a <code>button</code>. The <code>button</code> should have <code>onclick="addUser()"</code> in the HTML tag so that it can trigger the <code>addUser()</code> function.
+4. Now, create a <code>button</code>. The <code>button</code> should have <code>onclick="addUser()"</code> in the HTML tag so that it can trigger the <code>addUser()</code> function:
+```HTML
+<button onclick="addUser()">Login</button>
+```
 
 5. Replace the default <code>index.html</code> with your custom created <code>index.html</code>.
 
