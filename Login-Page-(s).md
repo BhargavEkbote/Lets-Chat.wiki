@@ -12,7 +12,11 @@ The login page is usually located in the index.html file, the default one can be
 
 1. Create a file and name it <code>index.html</code>.
 
-2. The file must link to LetsChat.js, the easiest way to do so is by adding this code snippet to the <code>body</code> or the <code>head</code> tags.
+2. The file must link to LetsChat.js, the easiest way to do so is by adding this code snippet to the <code>body</code> or the <code>head</code> tags:
+
+```HTML
+<script src="LetsChat.js"></script>
+```
 
 3. In the <code>body</code> section, there needs to be a textbox to enter the username and that textbox must have the id <code>user_name</code>.
 
