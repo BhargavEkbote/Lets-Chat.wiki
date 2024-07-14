@@ -1,6 +1,6 @@
-The navigation bar (navbar for short) is a menu in LetsChat that can be used to navigate through and between different pages, it is straightforward to customise and add extra sections to.
+The navigation bar (<code>navbar</code> for short) is a menu in LetsChat that can be used to navigate through and between different pages, it is straightforward to customise and add extra sections to.
 
-#### This is where the buttons are located and can be customised/extended:
+#### This is where the <code>links</code> are located and can be customised/extended:
 
 ```HTML
 <div class="collapse navbar-collapse" id="myNavbar">
