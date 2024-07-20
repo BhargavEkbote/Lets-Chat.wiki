@@ -31,3 +31,13 @@ The login page is usually located in the index.html file, the default one can be
 5. Replace the default <code>index.html</code> with your custom created <code>index.html</code>.
 
 6. You're all set!
+
+#### Customise the custom login page (Optional):
+
+1. Link your custom <code>index.html</code> to the universal <code><a href="https://github.com/BhargavEkbote/LetsChat/wiki/style.css/">style.css</a></code> file:
+```HTML
+<link rel="stylesheet" href="style.css">
+```
+This will make the page aligned with all the rest of the pages.
+
+2. Create and attach a custom <code>.css</code> file to your custom login page, if you have linked the universal <code><a href="https://github.com/BhargavEkbote/LetsChat/wiki/style.css/">style.css</a></code> file to your custom login page then make sure that your custom <code>.css</code> file is compatible with the universal <code><a href="https://github.com/BhargavEkbote/LetsChat/wiki/style.css/">style.css</a></code> file or else it might break the styling.
