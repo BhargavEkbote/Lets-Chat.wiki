@@ -1,7 +1,7 @@
 This will guide you in getting the code and building upon it.
 
 1. Clone the repository:
-<code>git clone https://github.com/BhargavEkbote/LetsChat.git</code>
+<code>git clone https://github.com/Project-LetsChat/LetsChat.git/</code>
 
 2. Open the folder in your text editor of choice.
 
