@@ -1,57 +1,68 @@
-This is a guide on how to set up a LetsChat instance, this guide is not complex and won't cover everything but it does cover the basics.
+# Getting Started with LetsChat: Basic Setup Guide
+This guide will walk you through the basic steps to set up a LetsChat instance. It covers the essentials, but you may need additional configurations based on your requirements.
 
-1. Download the latest <a href="https://github.com/Project-LetsChat/LetsChat/releases/">release</a>.
+## 2. Download LetsChat
+Download the latest release of LetsChat from the <a href="https://github.com/Project-LetsChat/LetsChat/releases/">official releases page</a>.
 
-2. Open it in your text editor of choice.
+## 2. Open in a Text Editor
+Extract the files and open the project in your preferred text editor.
 
-3. Add a backend in <code>kwitter_page.js</code> and <code>kwitter_room.js</code>.
+## 3. Add a Backend Configuration
+To connect your LetsChat instance to a backend, you need to configure <code>kwitter_page.js</code> and <code>kwitter_room.js</code>.
 
-### How to add a Backend:
-Fill the following sections in <code>kwitter_page.js</code> and <code>kwitter_room.js</code> with the appropriate data.
+#### How to Add a Backend
+In both <code>kwitter_page.js</code> and <code>kwitter_room.js</code>, you'll find a section for the Firebase configuration. Fill in the required details from your Firebase project:
 
 ```JavaScript
 firebaseConfig = {
-  apiKey: "",
-  authDomain: "",
-  databaseURL: "",
-  projectId: "",
-  storageBucket: "",
-  messagingSenderId: "",
-  appId: ""
+  apiKey: "<YOUR_API_KEY>",
+  authDomain: "<YOUR_AUTH_DOMAIN>",
+  databaseURL: "<YOUR_DATABASE_URL>",
+  projectId: "<YOUR_PROJECT_ID>",
+  storageBucket: "<YOUR_STORAGE_BUCKET>",
+  messagingSenderId: "<YOUR_MESSAGING_SENDER_ID>",
+  appId: "<YOUR_APP_ID>"
 }
 ```
+You can find these values in your Firebase Console under Project Settings > General.
 
-4. Replace all LetsChat branding.
+## 4. Replace LetsChat Branding and Links
+To customize the branding and links on your LetsChat instance, follow these steps:
 
-5. Replace the LetsChat links with your custom links in the <code>navbar</code>.
+#### Replace Branding
+Locate the following code in your HTML file and replace "LetsChat" with your desired name:
 
-#### This is where the links are located:
+```HTML
+<a class="navbar-brand" href="kwitter_room.html">YourBrandName</a>
+```
+
+#### Update Navigation Links
+
+In the <code>navbar</code> section of your HTML, replace the default LetsChat links with your custom links:
 
 ```HTML
 <div class="collapse navbar-collapse" id="myNavbar">
-		<ul class=" nav navbar-nav">
-			<li><a href="filter.html">Realtime Filters</a></li>
-			<li><a href="https://project-letschat.github.io/plugin-store/index.html">Plugin Store</a></li>
-			<li><a href="https://project-letschat.github.io/NeoChat/index.html">NeoChat</a></li>
-			<li><a href="#contact"> </a></li>
-		</ul>
-	</div>
+  <ul class=" nav navbar-nav">
+    <li><a href="filter.html">Realtime Filters</a></li>
+    <li><a href="https://your-custom-link.com">Your Plugin Store</a></li>
+    <li><a href="https://your-website-link.com">Your Website</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</div>
 ```
 
-#### This is where the name is located:
+###### You can grab the <code>navbar</code> template from the <code>Components</code> directory, which also includes the <code>navbar.css</code> styling file that is used to theme the navbar, make sure grab and link that file to your respective HTML files too. You can use it to style the navigation bar according to your theme.
 
-```HTML
-<a class="navbar-brand" href="kwitter_room.html">
-			LetsChat
-		</a>
-```
+### Optional Customisations
 
-###### You can grab the <code>navbar</code> template from the <code>Components</code> directory, which also includes the <code>navbar.css</code> styling file that is used to theme the navbar, make sure grab and link that file to your respective HTML files too.
+#### Optional: Customize Login Page
+If you'd like, replace the default login page with one of the login pages in the NeoLogins directory, you can check out the full guide <a href="https://github.com/Project-LetsChat/LetsChat/wiki/Login-Page-(s)/">here</a>.
 
-## Optional
+#### Optional: Add Plugins
 
-- Replace the default login page with one of the login pages in the NeoLogins directory, you can check out the full guide <a href="https://github.com/Project-LetsChat/LetsChat/wiki/Login-Page-(s)/">here</a>.
-- Patch in plugins from the <a href="https://project-letschat.github.io/plugin-store/">plugin store</a>.
+You can enhance your LetsChat instance by patching plugins from the [Official Plugin Store](https://project-letschat.github.io/plugin-store/).
 
-#### Reference implementation(s)
-<a href="https://project-letschat.github.io/NeoChat/index.html">NeoChat</a> is a great example of what kind of a website can be built on top of LetsChat. It is a LetsChat project that serves as a proof-of-concept/example of what a website built on top of LetsChat can be.
+### Reference implementation(s): NeoChat
+If you'd like to see an example of a website built on top of LetsChat, check out [NeoChat](https://project-letschat.github.io/NeoChat/index.html). It serves as a proof-of-concept for what can be achieved using LetsChat.
+
+#### LetsChat Social is an abandoned LetsChat implementation that was an official LetsChat Project, and was released the same day as LetsChat and stopped development on Jul 1, 2023. You can check the its source code under the <code>PREVIOUS</code> branch.
