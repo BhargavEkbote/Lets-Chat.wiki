@@ -62,7 +62,7 @@ If you'd like, replace the default login page with one of the login pages in the
 
 You can enhance your LetsChat instance by patching plugins from the [Official Plugin Store](https://project-letschat.github.io/plugin-store/).
 
-### Reference implementation(s): NeoChat
-If you'd like to see an example of a website built on top of LetsChat, check out [NeoChat](https://project-letschat.github.io/NeoChat/index.html). It serves as a proof-of-concept for what can be achieved using LetsChat.
+### Reference implementation(s): NovaChat
+If you'd like to see an example of a website built on top of LetsChat, check out [NovaChat](https://project-letschat.github.io/NovaChat/index.html). It serves as a proof-of-concept for what can be achieved using LetsChat.
 
-#### LetsChat Social is an abandoned LetsChat implementation that was an official LetsChat Project, and was released the same day as LetsChat and stopped development on Jul 1, 2023. You can check the its source code under the <code>PREVIOUS</code> branch.
+#### LetsChat Social is an abandoned LetsChat implementation that was an official LetsChat Project, and was released the same day as LetsChat and stopped development on Jul 1, 2023. You can check its source code under the <code>PREVIOUS</code> branch.
