@@ -1,5 +1,5 @@
 # Getting Started with LetsChat: Basic Setup Guide
-This guide will walk you through the basic steps to set up a LetsChat instance. It covers the essentials, but you may need additional configurations based on your requirements.
+This guide will walk you through the basic steps to set up a LetsChat instance. It covers the essentials but may need additional configurations based on your requirements.
 
 ## 2. Download LetsChat
 Download the latest release of LetsChat from the <a href="https://github.com/Project-LetsChat/LetsChat/releases/">official releases page</a>.
@@ -64,7 +64,5 @@ You can enhance your LetsChat instance by patching plugins from the [Official Pl
 
 ### Reference implementation(s): NovaChat
 If you'd like to see an example of a website built on top of LetsChat, check out [NovaChat](https://project-letschat.github.io/NovaChat/index.html). It serves as a proof-of-concept for what can be achieved using LetsChat.
-
-#### LetsChat Social is an abandoned LetsChat implementation that was an official LetsChat Project, and was released the same day as LetsChat and stopped development on Jul 1, 2023. You can check its source code under the <code>PREVIOUS</code> branch.
 
 ###### Note: Hosting your LetsChat instance is your responsibility. You can choose from various methods such as using a VPS provider, self-hosting on your server, or exploring other options that best fit your needs.
