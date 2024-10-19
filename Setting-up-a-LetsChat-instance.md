@@ -1,7 +1,7 @@
 # Getting Started with LetsChat: Basic Setup Guide
 This guide will walk you through the basic steps to set up a LetsChat instance. It covers the essentials but may need additional configurations based on your requirements.
 
-## 2. Download LetsChat
+## 1. Download LetsChat
 Download the latest release of LetsChat from the <a href="https://github.com/Project-LetsChat/LetsChat/releases/">official releases page</a>.
 
 ## 2. Open in a Text Editor
