@@ -1,4 +1,4 @@
-This is the ruleset for the Kwitter directory structure. It outlines what goes where and what does what.
+This is the ruleset for the Kwitter specification. It outlines what goes where and what does what.
 
 <code>src</code> files and directories structure:
 - <code>index.html</code>: This file holds the startup page of a site.
