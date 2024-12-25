@@ -11,3 +11,7 @@ This is the ruleset for the Kwitter specification. It outlines what goes where a
 - <code>Kwitter.css</code>: This is the legacy theming file for the Kwitter ruleset.
 - <code>game.css</code>: This is the theming file for the login page in LetsChat.
 - <code>main.js</code>: This is the universal JS file for LetsChat (And subsequently the Kwitter ruleset.).
+
+Every file communicates with each other by them being linked with each other, most data gets processed & outputted by the getData() function and this data is sometimes collected by the getData() function itself or by other functions like <a href="https://www.github.com/Project-LetsChat/LetsChat/wiki/addUser()/">addUser()</a>, the data collected from these other functions is sometimes handled by the function or handed off to the getData() function for processing and outputting.
+
+The getData() function is included in the Kwitter source code for use by plugins/modules.
