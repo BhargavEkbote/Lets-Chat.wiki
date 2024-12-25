@@ -15,3 +15,9 @@ This is the ruleset for the Kwitter specification. It outlines what goes where a
 Every file communicates with each other by them being linked with each other, most data gets processed & outputted by the getData() function and this data is sometimes collected by the getData() function itself or by other functions like <a href="https://www.github.com/Project-LetsChat/LetsChat/wiki/addUser()/">addUser()</a>, the data collected from these other functions is sometimes handled by the function or handed off to the getData() function for processing and outputting.
 
 The getData() function is included in the Kwitter source code for use by plugins/modules.
+
+Download the Kwitter source code in order to build a LetsChat plugin:
+```sh
+git clone https://www.github.com/Project-LetsChat/Kwitter.git/
+```
+Alternatively, you can <a href="https://www.github.com/Project-LetsChat/Kwitter/archive/refs/heads/main.zip/">click this link</a> to download the source code.
